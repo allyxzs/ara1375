@@ -1,0 +1,52 @@
+{
+  "collections": [
+    {
+      "title": "River Serpent Tales",
+      "region": "Amazon Basin",
+      "theme": "river beings",
+      "completeness": 92,
+      "sources": 5,
+      "consent": true
+    },
+    {
+      "title": "Headless Mule Accounts",
+      "region": "Southeast",
+      "theme": "night riders",
+      "completeness": 78,
+      "sources": 4,
+      "consent": true
+    },
+    {
+      "title": "Forest Guardian Songs",
+      "region": "Atlantic Forest",
+      "theme": "forest guardians",
+      "completeness": 85,
+      "sources": 3,
+      "consent": true
+    },
+    {
+      "title": "Drought Procession Chants",
+      "region": "Northeast",
+      "theme": "rituals",
+      "completeness": 64,
+      "sources": 2,
+      "consent": false
+    },
+    {
+      "title": "Pampas Ghost Lights",
+      "region": "South",
+      "theme": "apparitions",
+      "completeness": 55,
+      "sources": 1,
+      "consent": true
+    },
+    {
+      "title": "Unlabelled Field Tapes",
+      "region": "Central-West",
+      "theme": "oral history",
+      "completeness": 30,
+      "sources": 0,
+      "consent": false
+    }
+  ]
+}
